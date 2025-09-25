@@ -5,6 +5,11 @@ authors = []
 telemetry = false
 cache_dir = './.cache'
 requirements = []
+[contracts.charity-fund-contract]
+path = 'contracts/charity-fund-contract.clar'
+clarity_version = 2
+epoch = 2.5
+
 [contracts.charity-platform-contract]
 path = 'contracts/charity-platform-contract.clar'
 clarity_version = 2
